@@ -1,0 +1,5 @@
+data/
+.env
+*.csv
+*.zip
+.ipynb_checkpoints/
